@@ -16,15 +16,9 @@ Currently exploring **iOS development**.
 
 ### Stack
 
-<img alt="Python" src="https://img.shields.io/badge/Python-242424?style=flat-square&amp;logo=python&amp;logoColor=DDDDDD" />
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-242424?style=flat-square&amp;logo=typescript&amp;logoColor=DDDDDD" />
-<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-242424?style=flat-square&amp;logo=cplusplus&amp;logoColor=DDDDDD" />
-<img alt="C#" src="https://img.shields.io/badge/C%23-242424?style=flat-square&amp;logo=dotnet&amp;logoColor=DDDDDD" />
-<img alt="React" src="https://img.shields.io/badge/React-242424?style=flat-square&amp;logo=react&amp;logoColor=DDDDDD" />
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-242424?style=flat-square&amp;logo=nodedotjs&amp;logoColor=DDDDDD" />
-<img alt="Docker" src="https://img.shields.io/badge/Docker-242424?style=flat-square&amp;logo=docker&amp;logoColor=DDDDDD" />
-<img alt="Linux" src="https://img.shields.io/badge/Linux-242424?style=flat-square&amp;logo=linux&amp;logoColor=DDDDDD" />
-<img alt="iOS" src="https://img.shields.io/badge/iOS-242424?style=flat-square&amp;logo=apple&amp;logoColor=DDDDDD" />
+<p>
+<img alt="Python" src="https://img.shields.io/badge/Python-242424?style=flat-square&amp;logo=python&amp;logoColor=DDDDDD" /> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-242424?style=flat-square&amp;logo=typescript&amp;logoColor=DDDDDD" /> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-242424?style=flat-square&amp;logo=cplusplus&amp;logoColor=DDDDDD" /> <img alt="C#" src="https://img.shields.io/badge/C%23-242424?style=flat-square&amp;logo=dotnet&amp;logoColor=DDDDDD" /> <img alt="React" src="https://img.shields.io/badge/React-242424?style=flat-square&amp;logo=react&amp;logoColor=DDDDDD" /> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-242424?style=flat-square&amp;logo=nodedotjs&amp;logoColor=DDDDDD" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-242424?style=flat-square&amp;logo=docker&amp;logoColor=DDDDDD" /> <img alt="Linux" src="https://img.shields.io/badge/Linux-242424?style=flat-square&amp;logo=linux&amp;logoColor=DDDDDD" /> <img alt="iOS" src="https://img.shields.io/badge/iOS-242424?style=flat-square&amp;logo=apple&amp;logoColor=DDDDDD" />
+</p>
 
 ### GitHub activity
 
