@@ -6,13 +6,9 @@
 Currently exploring **iOS development**.
 </div>
 
-### Projects
+### Project
 
 - **[bruce-arsenal](https://github.com/quietdom/bruce-arsenal)** — Bruce firmware tooling
-- **[agent-sdk](https://github.com/quietdom/agent-sdk)** — unified SDK for coding agents
-- **[openmouse](https://github.com/quietdom/openmouse)** — browser-based mouse configuration
-- **[cybersecurity-dashboard](https://github.com/quietdom/cybersecurity-dashboard)** — security overview
-- **[riff](https://github.com/rootscripts/riff)** — desktop music player; upstream contributor
 
 ### Stack
 
