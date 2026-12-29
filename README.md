@@ -23,11 +23,8 @@ Currently exploring **iOS development**.
 ### GitHub activity
 
 <p align="center">
-  <img src="./stats.svg" width="49%" alt="Contributions over the last 12 months" />
-  <img src="https://github-readme-stats.vercel.app/api?username=quietdom&amp;show_icons=true&amp;hide_rank=true&amp;hide=contribs&amp;title_color=EDEDED&amp;text_color=BDBDBD&amp;icon_color=DDDDDD&amp;bg_color=161616&amp;border_color=343434&amp;border_radius=8" width="49%" alt="GitHub public repository stats" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=quietdom&amp;theme=dark&amp;background=161616&amp;border=343434&amp;stroke=343434&amp;ring=DDDDDD&amp;fire=DDDDDD&amp;currStreakNum=F5F5F5&amp;sideNums=F5F5F5&amp;currStreakLabel=DDDDDD&amp;sideLabels=BDBDBD&amp;dates=A1A1A1&amp;border_radius=8" width="100%" alt="GitHub contribution streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=quietdom&amp;theme=dark" width="39%" alt="GitHub public statistics" />
+  <img src="https://streak-stats.demolab.com/?user=quietdom&amp;theme=dark&amp;background=161616&amp;border=343434&amp;stroke=343434&amp;ring=DDDDDD&amp;fire=DDDDDD&amp;currStreakNum=F5F5F5&amp;sideNums=F5F5F5&amp;currStreakLabel=DDDDDD&amp;sideLabels=BDBDBD&amp;dates=A1A1A1&amp;border_radius=8" width="59%" alt="GitHub contribution streak" />
 </p>
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=quietdom&amp;theme=dark" width="100%" alt="GitHub contribution activity timeline" />
