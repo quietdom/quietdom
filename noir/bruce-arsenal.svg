@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="114" viewBox="0 0 410 114" role="img" aria-label="bruce-arsenal — Tools for Bruce firmware"><defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08090a"/><stop offset=".58" stop-color="#111214"/><stop offset="1" stop-color="#070809"/></linearGradient>
+<linearGradient id="silk" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#16181b" stop-opacity="0"/><stop offset=".32" stop-color="#a3a6aa" stop-opacity=".25"/><stop offset=".56" stop-color="#f3f3f4" stop-opacity=".63"/><stop offset=".76" stop-color="#63676c" stop-opacity=".09"/><stop offset="1" stop-color="#d9dcdf" stop-opacity=".48"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8d8d8" stop-opacity="0"/><stop offset=".45" stop-color="#d8d8d8" stop-opacity=".4"/><stop offset="1" stop-color="#c4c4c4" stop-opacity="0"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#a1a4a7" stop-opacity=".14"/><stop offset="1" stop-color="#0a0a0a" stop-opacity="0"/></radialGradient>
+<linearGradient id="type" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".6" stop-color="#e3e4e5"/><stop offset="1" stop-color="#92959a"/></linearGradient>
+</defs><clipPath id="clip"><rect width="410" height="114" rx="9"/></clipPath><g clip-path="url(#clip)"><rect width="410" height="114" fill="url(#bg)"/>
+<path d="M416 -34 C330 32 390 85 254 136 C360 95 463 64 445 -13Z" fill="url(#silk)" opacity=".7"/>
+<path d="M316 -10 C420 28 260 75 380 124" fill="none" stroke="url(#edge)" stroke-width=".7"/><path d="M322 -10 C415 28 272 75 386 124" fill="none" stroke="url(#edge)" stroke-width=".7"/><path d="M328 -10 C410 28 284 75 392 124" fill="none" stroke="url(#edge)" stroke-width=".7"/><path d="M334 -10 C405 28 296 75 398 124" fill="none" stroke="url(#edge)" stroke-width=".7"/><path d="M340 -10 C400 28 308 75 404 124" fill="none" stroke="url(#edge)" stroke-width=".7"/><path d="M346 -10 C395 28 320 75 410 124" fill="none" stroke="url(#edge)" stroke-width=".7"/><path d="M352 -10 C390 28 332 75 416 124" fill="none" stroke="url(#edge)" stroke-width=".7"/><path d="M358 -10 C385 28 344 75 422 124" fill="none" stroke="url(#edge)" stroke-width=".7"/>
+<path d="M18 31V19H27L30 22H40V31Q40 34 37 34H21Q18 34 18 31Z" fill="none" stroke="#b8bbbf" stroke-width="1.1"/>
+<text x="51" y="32" font-family="Arial, sans-serif" font-size="19" font-weight="600" fill="#f0f0f1">bruce-arsenal</text>
+<text x="18" y="59" font-family="Arial, sans-serif" font-size="14" fill="#c3c5c8">Tools for Bruce firmware</text>
+<text x="18" y="94" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" letter-spacing="1" fill="#95999e">FIRMWARE</text>
+<rect x="367" y="77" width="26" height="23" rx="5" fill="#111214" stroke="#45474a"/><path d="M374 89H386M381 85L386 89L381 93" fill="none" stroke="#d8d9db" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</g><rect x=".5" y=".5" width="409" height="113" rx="9" fill="none" stroke="#36383b"/></svg>
