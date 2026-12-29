@@ -54,12 +54,12 @@ const shift = (date, delta) => {
   const font = 'Segoe UI, Ubuntu, Helvetica Neue, sans-serif';
   const dayLabel = (value) => `${value} ${value === 1 ? 'day' : 'days'}`;
   const svg = `<svg width="440" height="140" viewBox="0 0 440 140" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${name}: ${total.toLocaleString('en-US')} contributions in the last year">
-  <rect x="0.5" y="0.5" width="439" height="139" rx="12" fill="#1A1B27" stroke="#292B3B"/>
-  <text x="24" y="34" fill="#BB9AF7" font-family="${font}" font-size="16" font-weight="600">${name}_</text>
-  <text x="416" y="34" text-anchor="end" fill="#A9B1D6" font-family="${font}" font-size="11">last 12 months · public + private</text>
-  <text x="24" y="82" fill="#C0CAF5" font-family="${font}" font-size="34" font-weight="700">${total.toLocaleString('en-US')}</text>
-  <text x="24" y="100" fill="#A9B1D6" font-family="${font}" font-size="11">contributions</text>
-  <text x="24" y="124" fill="#A9B1D6" font-family="${font}" font-size="12">streak <tspan fill="#7AA2F7" font-weight="600">${dayLabel(streak)}</tspan>   ·   active <tspan fill="#7AA2F7" font-weight="600">${dayLabel(active)}</tspan>   ·   best <tspan fill="#7AA2F7" font-weight="600">${best}</tspan></text>
+  <rect x="0.5" y="0.5" width="439" height="139" rx="12" fill="#161616" stroke="#343434"/>
+  <text x="24" y="34" fill="#EDEDED" font-family="${font}" font-size="16" font-weight="600">${name}_</text>
+  <text x="416" y="34" text-anchor="end" fill="#A1A1A1" font-family="${font}" font-size="11">last 12 months · public + private</text>
+  <text x="24" y="82" fill="#F4F4F4" font-family="${font}" font-size="34" font-weight="700">${total.toLocaleString('en-US')}</text>
+  <text x="24" y="100" fill="#A1A1A1" font-family="${font}" font-size="11">contributions</text>
+  <text x="24" y="124" fill="#A1A1A1" font-family="${font}" font-size="12">streak <tspan fill="#E5E5E5" font-weight="600">${dayLabel(streak)}</tspan>   ·   active <tspan fill="#E5E5E5" font-weight="600">${dayLabel(active)}</tspan>   ·   best <tspan fill="#E5E5E5" font-weight="600">${best}</tspan></text>
 </svg>
 `;
 
